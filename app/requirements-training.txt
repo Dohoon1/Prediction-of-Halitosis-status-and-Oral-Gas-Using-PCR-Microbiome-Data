@@ -1,0 +1,9 @@
+# Final refit environment / Python 3.10.22 (Windows x64)
+scikit-learn==1.7.2
+imbalanced-learn==0.14.2
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+openpyxl==3.1.5
+joblib==1.6.0
+threadpoolctl==3.7.0

@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "purpose": "synthetic-demo",
+  "threshold": 0.5,
+  "categories": {
+    "Sex": ["F", "M"],
+    "Smoking": ["No", "Yes"],
+    "Oral_hygiene": ["Good", "Moderate"]
+  },
+  "ranges": {
+    "Age": [18, 90],
+    "PCR_Eubacterium_nodatum": [0, 2000000],
+    "PCR_Porphyromonas_endodontalis": [0, 2000000]
+  },
+  "models": {
+    "Halitosis": {
+      "species": "PCR_Eubacterium_nodatum",
+      "mean": [40, 500000],
+      "scale": [20, 500000],
+      "weights": [0.1, 1, 0.05, -0.05, -0.1, 0.1, 0.05, -0.05],
+      "intercept": 0
+    },
+    "H2S_ppb": {
+      "species": "PCR_Porphyromonas_endodontalis",
+      "mean": [40, 500000],
+      "scale": [20, 500000],
+      "weights": [1, 10, 1, -1, -2, 2, 1, -1],
+      "intercept": 50
+    },
+    "CH3SH_ppb": {
+      "species": "PCR_Porphyromonas_endodontalis",
+      "mean": [40, 500000],
+      "scale": [20, 500000],
+      "weights": [0.5, 3, 1, -1, -1, 1, 0, 0],
+      "intercept": 15
+    },
+    "VSCs_ppb": {
+      "species": "PCR_Porphyromonas_endodontalis",
+      "mean": [40, 500000],
+      "scale": [20, 500000],
+      "weights": [1, 12, 0, 0, -1, 1, 1, -1],
+      "intercept": 65
+    }
+  }
+}
